@@ -56,9 +56,6 @@ Board of Technical Education, Lahore, learning web development from the ground u
 | **To-Do List App** | Add, complete and delete tasks; saves to browser storage | HTML, CSS, JavaScript | [Code](#) · [Live](#) |
 | **WordPress Business Site** | Custom-themed multi-page site with contact form | WordPress | [Code](#) · [Live](#) |
 
-> Replace the `#` links with your real repository and GitHub Pages URLs as each project goes live.
-
----
 
 ## GitHub Stats
 
